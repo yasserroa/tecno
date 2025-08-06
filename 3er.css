@@ -1,0 +1,399 @@
+
+#fondo1
+{
+    background-image:  url(imagenes/imagen.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center ;
+    width: 100% ;
+    margin: 0;
+    padding: 0;
+    min-height: 115vh;
+    border-radius: 5px;
+  
+}
+
+.cont
+{
+     text-align: center;
+    position: relative;
+    margin-top: -700px;
+    border-radius: 20px;
+    background-color:rgba(245, 244, 244, 0.8) ;
+    font-size: 30px;
+    color: black;
+    font-weight: 800
+}
+
+
+.seresa
+{   text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    font-size: 17px;
+    background-color: rgb(255, 255, 255,0.9);
+    width: 120px;
+    border-radius: 18px;
+    box-shadow: 0px 5px 15px rgb(82, 75, 75);
+    position:relative;
+    left: 600px;
+    margin-top: 30px;
+    padding: 2px 1px;  
+}
+
+.boton
+{   text-decoration: none;;
+    display: inline-block;
+    text-align: center;
+    font-size: 17px;
+    background-color: rgb(255, 255, 255,0.9);
+    width: 120px;
+    border-radius: 18px;
+    box-shadow: 0px 5px 15px rgb(82, 75, 75);
+    position:absolute;
+    left: 14%;
+    margin-top: -8px;
+    padding: 2px 1px;
+    
+}
+
+
+
+
+.bateria
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color:  rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(20px,30px);
+    margin-top: px;
+    box-shadow: 0px 4px 12px;
+}
+
+.bateria1
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-45px;
+    height: 80px;
+    border-radius: 8px;
+}
+.texto
+{
+    margin-top: -50px;
+}
+.bateria2
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(20px,30px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.dell
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-45px;
+    height: 80px;
+    border-radius: 8px;
+}
+.texto1
+{
+    margin-top: -50px;
+}
+.bateria3
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color:  rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(230px,30px);
+    margin-top: -555px;
+     box-shadow: 0px 4px 12px;
+}
+.lenovo
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-45px;
+    height: 100px;
+    border-radius: 8px;
+}
+.texto2
+{
+    margin-top: -50px;
+}
+.bateria4
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color:  rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(230px,30px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.mac
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-45px;
+    height: 100px;
+    border-radius: 8px;
+}
+.texto3
+{
+    margin-top: -50px;
+}
+.bateria5
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(440px,-530px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.asus
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-45px;
+    height: 100px;
+    border-radius: 8px;
+}
+.texto4
+{
+    margin-top: -55px;
+}
+.bateria6
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color:  rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(440px,-530px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.dell2
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-45px;
+    height: 100px;
+    border-radius: 8px;
+}
+.texto5
+{
+    margin-top: -55px;
+}
+.bateria7
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(630px,-1086px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.hp2
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-47px;
+    height: 100px;
+    border-radius: 8px;
+}
+.texto6
+{
+    margin-top: -59px;
+}
+.bateria8
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(630px,-1086px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.lenovo2
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-47px;
+    height: 83px;
+    border-radius: 8px;
+}
+.texto7
+{
+    margin-top: -60px;
+}
+.bateria9
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(830px,-1645px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.asus9
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-47px;
+    height: 83px;
+    border-radius: 8px;
+}
+.texto8
+{
+    margin-top: -60px;
+}
+.bateria10
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(830px,-1645px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.asus10
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-47px;
+    height: 83px;
+    border-radius: 8px;
+}
+.texto9
+{
+    margin-top: -60px;
+}
+.bateria11
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(1030px,-2200px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.lenovo11
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-47px;
+    height: 83px;
+    border-radius: 8px;
+}
+.texto10
+{
+    margin-top: -60px;
+}
+.bateria12
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);;
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:165px ;
+    transform: translate(1030px,-2200px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+}
+.lenovo12
+{
+    width: 160px;
+    margin: 5px;
+    position: relative;
+    left: -60px;
+    top:-48px;
+    height: 83px;
+    border-radius: 8px;
+}
+.texto11
+{
+    margin-top: -40px;
+}

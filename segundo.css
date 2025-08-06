@@ -1,0 +1,32 @@
+
+.container
+{
+    
+    background-image: url(imagenes/imagen.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    width: 104%;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    border-radius: 5px;
+
+}
+
+#formulario-compra
+{
+    text-align: center;
+    position: relative;
+    margin-top: -590px;
+    border-radius: 9px;
+    background-color:rgba(230, 220, 220, 0.8) ;
+    padding: 20px;
+    width: 400px;
+    left: 450px;
+    box-shadow: 0px 4px 10px ;
+   
+
+}
+
+

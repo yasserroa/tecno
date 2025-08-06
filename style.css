@@ -1,0 +1,647 @@
+/* primera parte de la pagina fondo mas menu etc.*/
+
+#fondo{
+    height: 102vh;
+    background-image: url(imagenes/tecnivb.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border-radius: 5px;
+
+    
+}
+
+#seccion2{
+
+    font-family: tahoma;
+    font-weight: 550 ;
+    font-style: italic;
+
+}
+
+.inicio
+{
+    display: inline-block;
+    text-align: center;
+    font-size: 27px;
+    background-color: rgb(255, 255, 255);
+    width: 100px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0.25);
+    position:absolute;
+    left: 47%;
+    margin-top: 20px;
+    
+
+}
+
+.button
+{
+
+    text-decoration: none;
+
+}
+
+.titulo
+{
+    text-align: center;
+    transform: translate(1px, 13px);
+}
+
+.bienvenido
+{
+    text-align: center;
+    transform: translate(1px,5px);
+
+}
+
+
+
+
+
+
+
+/* 2parte de la pagina tecnovibe , seccion de menus etc.*/
+
+.titulo2
+{
+    text-align: center;
+    transform: translate(1px ,13px);
+    
+
+
+
+}
+
+.start
+{
+    display: inline-block;
+    text-align: center;
+    font-size: 28px;
+    background-color: rgb(255, 255, 255);
+    width: 120px;
+    border-radius: 16px;
+    box-shadow: 0px 5px 15px rgba(0,0,0.25);
+    position:absolute;
+    left: 45%;
+    margin-top: 50px;
+}
+
+.products
+
+{
+    display: inline-block;
+    text-align: center;
+    font-size: 24.5px;
+    background-color: rgb(255, 255, 255);
+    width: 120px;
+    border-radius: 16px;
+    box-shadow: 0px 5px 15px rgba(0,0,0.25);
+    position:absolute;
+    left: 45%;
+    margin-top: 100px;
+    padding: 2px 1px;
+
+
+}
+.información
+{
+    display: inline-block;
+    text-align: center;
+    font-size: 23px;
+    background-color: rgb(255, 255, 255);
+    width: 120px;
+    border-radius: 16px;
+    box-shadow: 0px 5px 15px rgba(0,0,0.25);
+    position:absolute;
+    left: 45%;
+    margin-top: 160px;
+    padding: 2px 1px;
+
+
+}
+footer
+{
+    position: relative;
+    margin-top: 450px;
+    left: 20px;
+}
+
+/*2da pagina de la tienda , aqui estaran los productos*/
+
+.subtitulo
+{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 900;
+    color:rgb(63, 63, 61);
+    transform: translate(1px,15px);
+    background-color: rgba(253, 253, 253, 0.8);
+    border-radius: 8px;
+    
+    
+    
+
+
+
+}
+
+#fondo7
+{   
+
+    background-image: url(imagenes/imagen.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    width: 104%;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    border-radius: 5px;
+    
+    
+
+
+}
+.siguiente
+{
+    text-align: center;
+    border-color: rgb(28, 29, 31); 
+    font-size: 20px;
+   
+  
+    
+
+    
+    
+}
+.bton
+   {   text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    font-size: 17px;
+    background-color: rgb(255, 255, 255,0.9);
+    width: 120px;
+    border-radius: 18px;
+    box-shadow: 0px 5px 15px rgb(82, 75, 75);
+    position:absolute;
+    left: 633px;
+    margin-top: -3px;
+    padding: 2px 1px;  
+}
+
+    
+    
+
+.procesador
+{
+    
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:150px ;
+    transform: translate(14px,30px);
+     box-shadow: 0px 4px 12px;
+    
+
+    
+}
+
+.textopro1
+{
+    margin-top: -80px;
+    
+
+}
+.fondo1
+{  
+    
+    width: 290%;
+    margin: 15px;
+    position: relative;
+    left: -62px;
+    top:-59px;
+    height: 70px;
+    border-radius: 8px;
+}
+
+
+.procesador2
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:138px ;
+    transform: translate(160px,-220px);
+     box-shadow: 0px 4px 12px;
+}
+.textopro3
+{
+    margin-top: -80px;
+}
+.procesador3
+{
+        width: 150px;
+    margin: 5px;
+    position: relative;
+    left: -54px;
+    top:-54px;
+    height: 78px;
+    border-radius: 8px;
+}
+
+.procesador4
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color:  rgba(167, 167, 167, 0.685);
+    padding: 55px;
+    width: 50px;
+    border-radius: 8px;
+    height:127px ;
+    transform: translate(160px,-220px);
+     box-shadow: 0px 4px 12px;
+}
+
+
+.procesador5
+{
+        width: 150px;
+    margin: 5px;
+    position: relative;
+    left: -54px;
+    top:-54px;
+    height: 78px;
+    border-radius: 8px;
+}
+.textopro4
+{
+    margin-top: -68px;
+}
+.procesador8
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:138px ;
+    transform: translate(-50px,30px);
+    margin-top: -486px;
+     box-shadow: 0px 4px 12px;
+}
+.textopro5
+{
+    margin-top: -68px;
+}
+.procesador9
+{
+    width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+
+.procesador10
+{
+        font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:140px ;
+    transform: translate(390px,30px);
+    margin-top: -492px;
+     box-shadow: 0px 4px 12px;
+}
+.texto6
+{
+        margin-top: -76px;
+    
+}
+.procesador11
+{
+        width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+.procesador12
+{
+        font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:140px ;
+    transform: translate(-49px,278px);
+    margin-top: -250px;
+     box-shadow: 0px 4px 12px;
+}
+.texto7
+{
+        margin-top: -78px;
+}
+.procesador13
+{
+    width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+.container1
+{
+        font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:140px ;
+    transform: translate(120px,30px);
+    margin-top: -491px;
+     box-shadow: 0px 4px 12px;
+}
+.texto8
+{
+    margin-top: -78px;
+}
+.procesador15
+{
+    width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+.procesador17
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:140px ;
+    transform: translate(-49px,30px);
+    margin-top: 0px;
+     box-shadow: 0px 4px 12px;
+    
+}
+
+
+.texto10
+{
+    margin-top: -78px;
+
+}
+.procesador16
+{
+    width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+.procesador20
+{
+    font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:140px ;
+    transform: translate(120px,30px);
+    margin-top: -490px;
+     box-shadow: 0px 4px 12px;
+}
+.texto12
+{
+    margin-top: -78px;
+}
+.procesador18
+{
+    width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+.procesador22
+{
+        font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:140px ;
+    transform: translate(-49px,30px);
+    margin-top: 2px;
+     box-shadow: 0px 4px 12px;
+}
+.texto14
+{
+    margin-top: -78px;
+}
+.procesador24
+{
+    width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+.boton
+{   text-decoration: none;;
+    display: inline-block;
+    text-align: center;
+    font-size: 17px;
+    background-color: rgb(255, 255, 255,0.6);
+    width: 120px;
+    border-radius: 18px;
+    box-shadow: 0px 5px 15px rgb(82, 75, 75);
+    position:absolute;
+    left: 14%;
+    margin-top: -13px;
+    padding: px 1px;
+    
+}
+/*3ra pagina de productos , aqui van las baterias*/
+
+/*4ta pagina de productos , aqui solo van discos duros*/
+.procesador23
+{
+        font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color:  rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:140px ;
+    transform: translate(129px,-462px);
+    margin-top: 2px;
+     box-shadow: 0px 4px 12px;
+}
+.texto15
+{
+    margin-top: -78px;
+}
+.procesador25
+{
+    width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+.procesador27
+{
+        font-size: 16px;
+    list-style-type: none;
+    border:2px solid black;
+    background-color: rgba(167, 167, 167, 0.685);
+    padding: 50px;
+    width: 50px;
+    border-radius: 8px;
+    height:140px ;
+    transform: translate(-49px,50px);
+    margin-top: 2px;
+     box-shadow: 0px 4px 12px;
+    
+
+}
+.texto16
+{
+    margin-top: -78px;
+}
+.procesador26
+{
+    width: 144px;
+    margin: 5px;
+    position: relative;
+    left: -51px;
+    top:-51px;
+    height: 70px;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*pagina de busqueda #7*/
+.paginadebusqueda
+{
+    
+    background-image: url(imagenes/imagen.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    width: 100% ;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}

@@ -1,0 +1,25 @@
+#fondo6
+{
+    background-image: url(imagenes/white-clouds-appearing-to-have-snowed-in-the-landscape-above-the-clouds-wallpaper-1920x1200_6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    width: 100% ;
+    margin: 0;
+    padding: 0;
+    height: 110vh;
+    border-radius: 5px;
+
+}
+.conten1
+{
+    position: relative;
+    margin-top: -700px;
+    left: 50px;
+}
+footer
+{
+    position: relative;
+    margin-top: 290px;
+    left: 20px;
+}
